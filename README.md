@@ -1,10 +1,11 @@
-# Stay Purrrrrfectly Still
+# Thin Air
 
-Every cat lover knows what an honour it is when a cat chooses their lap for nap time. Cats are fickle creatures, and once you’re picked, there is only one rule: stay perfectly still. Stay Purrrrrfectly Still is a cozy cat petting simulation game done in virtual reality to immerse the player in the experience of having a cat on their lap! 
+Thin Air is a 2D turn-based expedition survival strategy game where the player, a professional mountain climber, is determined to be the first to summit Mount Kyrmew. Scaling the fourth largest mountain in the world isn’t an easy feat, however. The player must assemble a climbing team, manage resources, and traverse risky terrain to survive the mountain.
 
-The player begins with a cat resting on them and they must pet it to keep it happy. The objective of the game is to maintain the cat’s happiness while managing objectives that appear in the surrounding environment. Excessive movement or cat neglect will cause the cat to become annoyed and eventually leave, ending the game.
+The player begins by hiring climbers for their team. Each climber has a career that gives them unique strengths and weaknesses on the mountain. The player must also buy the equipment for the expedition, including food, climbing gear, and warm clothes. There is only so much money allotted to this endeavour, though, so one must be strategic in how they spend it! 
 
-As the player pets the cat, their points will increase, but so too will the difficulty. Objectives will begin to appear at random intervals to distract the player from petting the cat. These distractions will include audio, visual, and haptic elements, and will challenge the player to lean, use both hands, or act quickly. All objectives will decrease the player’s points if they aren’t completed, but some will decrease the cat’s mood as well. With each new level, the frequency, intensity, duration, and number of distractions will increase, and the cat will become more sensitive to movement, noise, and a lack of petting.
+Once the team and the gear are chosen, the climb commences! The player must be watchful of several different intersecting stats, including team health, food rations, gear usage, clothing distribution, trekking speed, weather conditions, and time to make sure they reach the summit in as close to one piece as possible. The player must constantly adapt to changing conditions and unexpected events. Beware of avalanches and snowstorms, injuries and illnesses, and items left behind by those who attempted the climb before… 
 
-The primary motivation behind this cat petting simulator is to explore how VR can turn the player’s ordinary environment into an engaging and emotional game with just a few elements. As well, this game aims to challenge the traditional use of VR by focusing on stillness rather than movement. This makes the game more accessible within small spaces and reduces motion sickness.
+The motivation behind this project was to create a simple, fun game that uses a lot of probability and can be replayed in a hundred different ways, but isn’t difficult to learn or timely to complete. I was inspired by Oregon Trail and by the book Thin Air: A Ghost Story by Michelle Paver, which is also the namesake for the game.
+
 
